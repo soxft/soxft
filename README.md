@@ -11,8 +11,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-YAML   1 min                 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣤⣀⣀   89.60 %
-Bash   0 secs                ⣿⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   10.40 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
